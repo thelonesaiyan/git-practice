@@ -120,3 +120,7 @@
   ```
   git merge <branch-name>
   ```
+  `to abort the merge conflict use this command`
+  ```
+  git merge --abort
+  ```
