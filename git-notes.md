@@ -98,12 +98,25 @@
 - It also helps in creating a branch 
 - Example : 
   ```
-  git swithc -c <branch-name>
+  git switch -c <branch-name>
   ```
 
 ### git branch
 - This command gives the list of all the branches and `*` this before the branch name identifes your current branch
+- This also helps in maintaing the branchs in git like create, delete, update
 - Example : 
   ```
   git branch
+  ```
+  `to delete a branch we can use`
+  ```
+  git branch -d <branch-name>
+  ```
+
+### git merge 
+- This helps to merge two branches, basically move one branch changes which are not present in another branch to that branch.
+- It add changes of the branch mentioned after merge in comamnd to the current branch
+- Example: 
+  ```
+  git merge <branch-name>
   ```
