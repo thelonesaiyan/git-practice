@@ -147,3 +147,11 @@
   ```
   git reset --soft HEAD~1
   ```
+
+### git revert
+- This helps in reverting a pushed commit to remote, by adding a additional commit which tells that the revert for that commit is done
+- Example: 
+  ```
+  git revert <commit-id>
+  ```
+
