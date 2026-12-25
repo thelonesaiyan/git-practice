@@ -52,7 +52,7 @@
     
 
 ### git add
-- This command helps us to move the local changes to a staging area, from where we can mve these changes to remote servers.
+- This command helps us to move the local changes to a staging area .
 
 - To use it after doing the changes and select the changes which we want to add to the remote server via the commits.
 - Example: 
@@ -91,4 +91,19 @@
 - Example : 
   ```
   git push
+  ```
+
+### git switch
+- It helps to move between different brnaches in our git trees.
+- It also helps in creating a branch 
+- Example : 
+  ```
+  git swithc -c <branch-name>
+  ```
+
+### git branch
+- This command gives the list of all the branches and `*` this before the branch name identifes your current branch
+- Example : 
+  ```
+  git branch
   ```
