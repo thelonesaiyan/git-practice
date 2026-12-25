@@ -70,6 +70,10 @@
    ```
    git commit -m "Git Commands Basics notes"
    ```
+   `update the last commit message`
+   ```
+   git commit --amend -m "new message" 
+   ```
 
 ### git fetch
 - This helps in updating the local branches with the new changes happened at the remote basically it fetch the remote commits done after the last local commit,
@@ -124,4 +128,22 @@
   `to abort the merge conflict use this command`
   ```
   git merge --abort
+  ```
+
+### git restore
+- This helps in reverting the changes in local unstaged files permanently
+- Example: 
+  ```
+  git restore <file-name>
+  ```
+  `to revert staged changes but keep them in local`
+  ```
+  git restore --staged <file-name>
+  ```
+
+### git reset
+- This helps in reverting the commited changes to the staging area
+- Example : 
+  ```
+  git reset --soft HEAD~1
   ```
