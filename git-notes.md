@@ -66,9 +66,29 @@
 - This command helps us to add a description to inform what changes does this commit containg the files has.
 
 - To use it for adding the info about the commit.
-- Example
-```
-git commit -m "Git Commands Basics notes"
-```
+- Example: 
+   ```
+   git commit -m "Git Commands Basics notes"
+   ```
 
 ### git fetch
+- This helps in updating the local branches with the new changes happened at the remote basically it fetch the remote commits done after the last local commit,
+- This does not update the local branch tree, so safe to use
+- Example :
+  ```
+  git fetch
+  ```
+
+### git pull
+- This is the fetch command only but with the extra fetaure which is it will update our local branch history with the remote one.
+- Example : 
+  ```
+  git pull
+  ```
+
+### git push
+- This helps in moving the commits(changes) from the local machine to the remote server.
+- Example : 
+  ```
+  git push
+  ```
