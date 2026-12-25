@@ -2,44 +2,71 @@
 
 ## Level 1: Basics
 
+### git init
+- This command is used to make a project/directory to be tracked by git, It creates a hidden folde `.git` which will store the history of that project/directory.
+- This will be executed or runned only in the start of the projects.
+- Example: 
+    ```
+    git init
+    ```
+
+### git diff
+- This will tell the differences line by line for each files, `+` means added and `-` means removed
+- Whenever we want to see the differences done we can use this command
+- Example:
+  `it gives the difference between the working folder vs staging area` 
+  ``` 
+  git diff
+  ```
+  `it gives the difference between staging area vs last commit`
+  ```
+  git diff --staged
+  ```
+
+### git log 
+- This tells the information about the commits (newest first)
+- Example : 
+  ```
+  git log
+  git log --oneline
+  git log -p
+  ```
+
 ### git status
-    This command helps us to check the working tree, Basically it will give you the information about the changes which are done in the code.
+- This command helps us to check the working tree, Basically it will give you the information about the changes which are done in the code.
 
-    To use it before the commits or pushing the changes to remote branches
+- To use it before the commits or pushing the changes to remote branches
     
-    Example:
-
-    ```bash
+- Example:
+    ```
     git status
     ```
-    
+    result : 
+    ```
     On branch main
-
     No commits yet
-
     Untracked files:
-    (use "git add <file>..." to include in what will be committed)
-        git-notes.md
+        (use "git add <file>..." to include in what will be committed)
+            git-notes.md
+    ```
     
 
 ### git add
-    This command helps us to move the local changes to a staging area, from where we can mve these changes to remote servers.
+- This command helps us to move the local changes to a staging area, from where we can mve these changes to remote servers.
 
-    To use it after doing the changes and select the changes which we want to add to the remote server via the commits.
-    Example: 
-
-    ```bash
-    git add '<file-name>' or git add .
+- To use it after doing the changes and select the changes which we want to add to the remote server via the commits.
+- Example: 
     ```
-
-    Note: if we use '.' it will select all the files in local which are changed, newlycreated, untracked after the last commit
+    git add '<file-name>'
+    git add .
+    ```
+``Note: if we use '.' it will select all the files in local which are changed, newlycreated, untracked after the last commit``
 
 ### git commit
-    This command helps us to add a description to inform what changes does this commit containg the files has.
+- This command helps us to add a description to inform what changes does this commit containg the files has.
 
-    To use it for adding the info about the commit.
-
-    ```bash
-    git commit -m "Git Commands Basics notes"
-    ```
-
+- To use it for adding the info about the commit.
+- Example
+```
+git commit -m "Git Commands Basics notes"
+```
