@@ -197,3 +197,12 @@
   git tag -d <tag-name>
   git push origin --delete <tag-name>
   ``` 
+
+### git rebase
+- This helps in merging two branch changes sequencially, like it maintains the commit history of both the branches, and instead of adding everything in a single commit,
+  it hepls in mainting the history clean and more informative.
+- Example:
+  `<target-branch> is the brnach whos changes you want on your current brnach`
+  ```
+  git rebase <target-branch>
+  ```
