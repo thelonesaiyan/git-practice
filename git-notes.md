@@ -206,3 +206,10 @@
   ```
   git rebase <target-branch>
   ```
+
+### git cherrypick
+- This helps in taking specific commits from a different brnach in the current branch
+- Example:
+  ```
+  git cherrypick <commit-id>
+  ```
