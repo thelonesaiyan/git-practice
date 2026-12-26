@@ -155,3 +155,21 @@
   git revert <commit-id>
   ```
 
+### git stash
+- This command helps in saving the uncommitted changes or the changes which are not moved to staging area, and will not be required to move these changes now but later.
+- Example: 
+  ```
+  git stash
+  ```
+  `to list the stashed changes use`
+  ```
+  git stash list
+  ```
+  `to get the changes back use this`
+  ```
+  git stash pop
+  ```
+  `to move the untracked files as well use`
+  ```
+  git stash -u
+  ```
