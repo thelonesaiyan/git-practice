@@ -220,3 +220,8 @@
   ```
   git reflog
   ```
+  `to rescue a change/commit use this method for cleaner approach`
+  ```
+  git branch <branch-name> <recover-commit-id>
+  git merge <branch-name>
+  ```
