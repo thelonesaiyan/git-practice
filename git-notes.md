@@ -213,3 +213,10 @@
   ```
   git cherr-ypick <commit-id>
   ```
+
+### git reflog
+- This is the history log book of the HEADs, it maintains all the info of the HEAD in local memory and it expires after sometime.
+- Example:
+  ```
+  git reflog
+  ```
