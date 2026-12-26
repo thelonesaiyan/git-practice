@@ -173,3 +173,27 @@
   ```
   git stash -u
   ```
+
+### git tag
+- This helps in creating a label or identifier for a commit. Used for versioning. It makes kind of a seperate branch which can not be modified later
+- Example:
+  ```
+  git tag <tag-name>
+  ```
+  `If wanted to create a tag from a specifc commit use`
+  ```
+  git tag <tag-name> <commit-id>
+  ```
+  `If you want to create a tag with more details like date, message`
+  ```
+  git tag -a <tag-name> <commit-id> -m "Message"
+  ```
+  `to list all tags`
+  ```
+  git tag
+  ```
+  `to delete a tag from local or remote`
+  ```
+  git tag -d <tag-name>
+  git push origin --delete <tag-name>
+  ``` 
